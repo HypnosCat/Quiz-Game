@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxy77b6chqbjf"]
+
+[sub_resource type="PointMesh" id="PointMesh_ta5as"]
+
+[node name="RemotePlayer" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("PointMesh_ta5as")
+
+[node name="Node3D" type="Node3D" parent="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8082936, 0)
+
+[node name="Top_Name_Label" type="Label3D" parent="MeshInstance3D/Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7434099, 0)
+billboard = 2
+text = "test"
+
+[node name="CharacterSprite" type="Sprite3D" parent="MeshInstance3D"]
+transform = Transform3D(0.08, 0, 0, 0, 0.08, 0, 0, 0, 0.08, 0, 0.35139418, 0)
+billboard = 1
+alpha_cut = 1
+
+[node name="HandsSprite" type="Sprite3D" parent="MeshInstance3D"]
+transform = Transform3D(0.08, 0, 0, 0, 0.08, 0, 0, 0, 0.08, 0, 0.412, -0.4)
+billboard = 1
+
+[node name="CardsAnchor" type="Node3D" parent="MeshInstance3D/HandsSprite"]
+transform = Transform3D(1, 0, 0, 0, 1, -5.9604645e-08, 0, 5.9604645e-08, 1, -0.005, -0.2, 2)

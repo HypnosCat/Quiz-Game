@@ -1,0 +1,36 @@
+[remap]
+
+importer="font_data_dynamic"
+type="FontFile"
+uid="uid://y18o2opvdoga"
+path="res://.godot/imported/Moon Flower.otf-8f72b928d219e5c7cd9313e407ed10d5.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/Moon Flower.otf"
+dest_files=["res://.godot/imported/Moon Flower.otf-8f72b928d219e5c7cd9313e407ed10d5.fontdata"]
+
+[params]
+
+Rendering=null
+antialiasing=1
+generate_mipmaps=true
+disable_embedded_bitmaps=true
+multichannel_signed_distance_field=true
+msdf_pixel_range=4
+msdf_size=48
+allow_system_fallback=true
+force_autohinter=false
+modulate_color_glyphs=false
+hinting=1
+subpixel_positioning=4
+keep_rounding_remainders=true
+oversampling=0.0
+Fallbacks=null
+fallbacks=[]
+Compress=null
+compress=true
+preload=[]
+language_support={}
+script_support={}
+opentype_features={}

@@ -1,0 +1,96 @@
+[gd_scene load_steps=7 format=3 uid="uid://diajhb0gjdcil"]
+
+[ext_resource type="Script" uid="uid://b51hd7w02558i" path="res://nodes_scripts/registration_gui.gd" id="1_yfpch"]
+[ext_resource type="Texture2D" uid="uid://do7t8a6e7st1d" path="res://assets/UI/InitScene/panel_text.png" id="2_0fwlr"]
+[ext_resource type="Texture2D" uid="uid://b2omrhbbmatas" path="res://assets/UI/InitScene/edit_tab.png" id="2_yfpch"]
+[ext_resource type="FontFile" uid="uid://y18o2opvdoga" path="res://assets/fonts/Moon Flower.otf" id="3_lxpt5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0fwlr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sk1uq"]
+
+[node name="RegistrationGui" type="CanvasLayer"]
+script = ExtResource("1_yfpch")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -480.00003
+offset_top = -132.00002
+offset_right = 465.99997
+offset_bottom = 124.999985
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+pivot_offset = Vector2(500, 100)
+texture = ExtResource("2_0fwlr")
+
+[node name="TextureRect2" type="TextureRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -224.00003
+offset_top = -28.0
+offset_right = 419.99997
+offset_bottom = 54.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_yfpch")
+
+[node name="NameInput" type="LineEdit" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -216.0
+offset_top = -20.0
+offset_right = 64.0
+offset_bottom = 36.242424
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("3_lxpt5")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0fwlr")
+placeholder_text = "Enter your name..."
+max_length = 128
+flat = true
+
+[node name="SubmitButton" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 64.0
+offset_top = -20.0
+offset_right = 192.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_lxpt5")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/focus = SubResource("StyleBoxEmpty_sk1uq")
+text = "CONFIRM"
+flat = true
